@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scopewell | HOA bid coordination in Raleigh-Durham</title>
+<meta name="claude:search" content="Website for Scopewell, a bid-coordination service for HOA management firms and self-managed boards in Raleigh-Durham. Navy, green and white, built like a bid form: three sample bid slips that roll up into one comparison line, the real sample packet, a ten-business-day calendar, terms, and a request link.">
+<meta name="description" content="Scopewell gets your HOA three verified contractor bids and puts them on one page your board can vote on, in ten business days. Raleigh, Durham and Chapel Hill.">
+<link rel="icon" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="theme-color" content="#1F2A44">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Scopewell">
+<meta property="og:title" content="Scopewell | Three verified bids on one page your board can vote on">
+<meta property="og:description" content="Bid coordination for HOA management firms and self-managed boards in Raleigh, Durham and Chapel Hill. Scope, three verified bids and a one-page comparison in ten business days.">
+<meta property="og:url" content="https://scopewellnc.com/">
+<meta property="og:image" content="https://scopewellnc.com/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,500..600;1,6..72,500&family=Public+Sans:wght@400;600&display=swap">
+<style>
+/* Contract: DESIGN.md v1.1 (carbonless bid form). Tokens below are the only colors and sizes used. */
+:root{color-scheme:light;--ink:#1F2A44;--ink-2:#3D4760;--white:#FFFFFF;--paper:#F7F6F2;--tint:#E8ECF3;--green-tint:#E6F1E6;--green-soft:#8FD094;--green:#2E7D32;--green-dark:#256628;--rule:rgba(31,42,68,.22);
+--f-display:"Newsreader","Iowan Old Style",Georgia,serif;--f-body:"Public Sans","Helvetica Neue",Arial,sans-serif;
+--s1:17px;--s2:22.5px;--s3:30px;--s4:40px;--s5:clamp(34px,4.6vw,53px);
+--pad:max(4vw,20px);--max:1240px}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:84px;scroll-behavior:smooth;scrollbar-color:var(--ink) var(--white);accent-color:var(--green);caret-color:var(--green)}
+body{margin:0;background:var(--white);color:var(--ink);font:400 var(--s1)/1.6 var(--f-body);overflow-x:clip;font-variant-numeric:tabular-nums}
+::selection{background:var(--tint);color:var(--ink)}
+h1,h2,h3{font-family:var(--f-display);font-weight:500;line-height:1.04;letter-spacing:-.018em;font-optical-sizing:auto;font-variant-numeric:lining-nums;text-wrap:balance;margin:0}
+h2{font-size:clamp(32px,3.9vw,48px)}
+p{margin:0 0 16px;max-width:66ch}
+a{color:var(--ink);text-underline-offset:3px;text-decoration-thickness:1.5px}
+a:hover{color:var(--green)}
+:focus-visible{outline:3px solid var(--green);outline-offset:3px;border-radius:2px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:4px;background:var(--green);color:var(--white);font:600 16px/1 var(--f-body);text-decoration:none;transition:background-color .15s cubic-bezier(.2,.8,.2,1),transform .15s cubic-bezier(.2,.8,.2,1)}
+.btn:hover{background:var(--green-dark);color:var(--white)}.btn:active{transform:translateY(1px)}
+.perf{height:16px;background:radial-gradient(circle at 8px 8px,var(--white) 3px,transparent 3.5px) 0 0/22px 16px repeat-x;border-top:1.5px dashed var(--rule)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{border-bottom:1px solid var(--rule);background:var(--white);position:sticky;top:0;z-index:5}
+.top .wrap{display:flex;align-items:center;gap:28px;min-height:72px;flex-wrap:wrap}
+.top img{height:27px;display:block}
+.top nav{margin-left:auto;display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+.top nav a{font-weight:600;font-size:15px;text-decoration:none}
+.top nav a:hover{text-decoration:underline}
+.top .btn{min-height:42px;padding:0 16px;font-size:15px}
+@media(max-width:780px){.top nav a:not(.btn){display:none}}
+</style>
+<header class="top"><div class="wrap">
+  <a href="index.html" aria-label="Scopewell home"><img src="assets/wordmark.svg" alt="Scopewell" width="120" height="27"></a>
+  <nav aria-label="Main">
+    <a href="#packet">Product</a><a href="#trades">Trades</a><a href="#timeline">How it works</a><a href="#contractors">Contractors</a><a href="#contact">Contact</a>
+    <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSdhF74ZkAnkpQjIoyxmmRJj4St-F3AcYtlVZgbdQwkEioommQ/viewform?usp=header">Start a packet</a>
+  </nav>
+</div></header>
+
+<style>
+.hero{position:relative;background:var(--ink);overflow:hidden}
+.hero-photo{position:absolute;inset:0;margin:0}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 62%;display:block;animation:settle-photo 14s cubic-bezier(.16,1,.3,1) both;transform-origin:30% 70%}
+@keyframes settle-photo{from{transform:scale(1.08)}to{transform:scale(1)}}
+.hero-grid{position:relative;max-width:var(--max);margin:0 auto;padding:clamp(120px,18vh,200px) var(--pad) 0;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(24px,4vw,56px);align-items:end;min-height:clamp(600px,84vh,780px)}
+.panel{background:var(--ink);color:var(--white);padding:clamp(28px,3.6vw,48px);margin-left:calc(-1 * clamp(28px,3.6vw,48px));border-radius:2px 2px 0 0;animation:rise .7s cubic-bezier(.16,1,.3,1) .1s both}
+.panel h1{font-size:clamp(36px,4.1vw,56px);line-height:1.04;color:var(--white)}
+.panel p{color:#D3D8E2;font-size:18px;margin:18px 0 26px}
+.panel .offer{font-size:15.5px;color:#E4E7EE;margin:18px 0 0;max-width:52ch}.panel .offer b{color:var(--green-soft);font-weight:600}
+.panel .area{font-size:15px;color:#C3C9D6;margin:16px 0 0}
+.credit{position:absolute;right:var(--pad);top:14px;font-size:12px;color:rgba(255,255,255,.85);text-shadow:0 1px 2px rgba(0,0,0,.6);margin:0}
+@keyframes rise{from{transform:translateY(24px)}to{transform:none}}
+.slips{position:relative;align-self:end;display:grid;gap:14px;justify-items:start;padding-bottom:clamp(28px,4vw,48px)}
+.slip{position:relative;width:min(330px,100%);background:var(--white);border-radius:2px;padding:16px 18px 12px;box-shadow:0 2px 0 rgba(31,42,68,.08),0 26px 40px -22px rgba(0,0,0,.55);animation:deal .6s cubic-bezier(.16,1,.3,1) both}
+.slip:nth-child(1){margin-left:0;animation-delay:.45s;--r:-2deg}
+.slip:nth-child(2){margin-left:clamp(24px,4vw,64px);animation-delay:.6s;--r:1.5deg}
+.slip:nth-child(3){margin-left:clamp(48px,8vw,128px);animation-delay:.75s;--r:-1deg}
+@keyframes deal{from{transform:translate(70px,-40px) rotate(var(--r))}to{transform:none}}
+.slip-h{display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid var(--ink);padding-bottom:7px;margin-bottom:4px;gap:10px}
+.slip-h b{font:600 21px/1.1 var(--f-display)}
+.slip-h span{font-size:12.5px;color:var(--ink-2);text-align:right}
+.slip dl{margin:0;display:grid;grid-template-columns:auto 1fr;font-size:14px}
+.slip dt,.slip dd{padding:6px 0;border-bottom:1px dashed var(--rule);margin:0}
+.slip dd{text-align:right;font-weight:600}
+.slip dd.note{font-weight:400;color:var(--ink-2)}
+.slip dt:last-of-type,.slip dd:last-of-type{border-bottom:0}
+.ok{display:inline-flex;align-items:center;gap:6px}
+.ok svg{width:15px;height:15px;flex:none}
+.draw{stroke-dasharray:1;stroke-dashoffset:0;animation:draw .45s cubic-bezier(.16,1,.3,1) 1.25s backwards}
+.slip:nth-child(2) .draw{animation-delay:1.4s}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.flag{display:inline-block;border:1.5px solid var(--ink);border-radius:2px;padding:0 5px;font-size:12.5px;font-weight:600;margin-left:6px}
+.under{padding:clamp(64px,7vw,96px) 0 clamp(48px,6vw,80px)}
+.rollup{border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);display:grid;grid-template-columns:minmax(0,1.1fr) repeat(3,minmax(0,1fr));align-items:center;animation:rise .6s cubic-bezier(.16,1,.3,1) 1.7s both}
+.rollup>*{padding:14px 16px 14px 0}
+.rollup .lbl{font:600 22px/1.15 var(--f-display)}
+.rollup .lbl small{display:block;font:400 14px/1.4 var(--f-body);color:var(--ink-2);margin-top:3px}
+.rollup .v{font-size:15px;border-left:1px solid var(--rule);padding-left:16px}
+.rollup .v b{display:block;font:500 28px/1.1 var(--f-display);letter-spacing:-.01em;font-variant-numeric:lining-nums tabular-nums}
+.sample{font-size:13px;color:var(--ink-2);margin:12px 0 0}
+@media(max-width:980px){
+  .hero-grid{grid-template-columns:1fr;min-height:0;padding-top:clamp(220px,38vw,320px)}
+  .panel{margin-left:calc(-1 * var(--pad));margin-right:calc(-1 * var(--pad));border-radius:0}
+  .hero{background:var(--white)}
+  .slips{height:auto;margin:0 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;padding:22px 0 0;justify-items:stretch;background:var(--white);margin-left:calc(-1 * var(--pad));margin-right:calc(-1 * var(--pad));padding-left:var(--pad);padding-right:var(--pad)}
+  .slip,.slip:nth-child(n){position:static;width:auto;margin-left:0;justify-self:stretch;box-shadow:0 1px 0 rgba(31,42,68,.12),0 8px 18px -10px rgba(31,42,68,.35);outline:1px solid var(--rule);outline-offset:-1px}
+  .hero-photo{bottom:auto;height:clamp(260px,44vw,380px)}
+  .under{padding-top:28px}
+}
+@media(max-width:600px){.rollup{grid-template-columns:1fr 1fr 1fr;align-items:start}.rollup .v b{font-size:24px}.rollup .lbl{grid-column:1/-1;border-bottom:1px solid var(--rule)}.rollup .v:first-of-type{border-left:0;padding-left:0}}
+</style>
+<section class="hero">
+  <figure class="hero-photo"><img src="assets/hero-greer-1600.jpg" srcset="assets/hero-greer-1600.jpg 1600w, assets/hero-greer-2400.jpg 2400w, assets/hero-greer-3200.jpg 3200w" sizes="100vw" alt="Aerial view of a tree-lined Carolina neighborhood with cul-de-sacs, lawns and a community pool" width="3200" height="2132" fetchpriority="high"></figure>
+  <p class="credit">Photo: Zac Gudakov, Unsplash</p>
+  <div class="hero-grid">
+    <div class="panel">
+      <h1>Three verified bids on one page your board can vote on.</h1>
+      <p>Send us the project. We write the scope, source contractors new to your community, verify their insurance and registration, and deliver a board-ready comparison in 10 business days.</p>
+      <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSdhF74ZkAnkpQjIoyxmmRJj4St-F3AcYtlVZgbdQwkEioommQ/viewform?usp=header">Start a packet</a>
+      <p class="offer"><b>Founding client program:</b> first packet free in exchange for a short feedback call. One per company, first 10 companies.</p>
+      <p class="area">Built for management firms and self-managed boards in Wake, Durham and Orange counties.</p>
+    </div>
+    <div class="slips" aria-label="Three sample bids">
+    <article class="slip">
+      <div class="slip-h"><b>Bid A</b><span>Sample Fencing LLC</span></div>
+      <dl>
+        <dt>Total</dt><dd>$6,840</dd>
+        <dt>Warranty</dt><dd>2 years</dd>
+        <dt>Insurance</dt><dd><span class="ok"><svg viewBox="0 0 16 16" aria-hidden="true"><path class="draw" d="M2.5 8.5l3.5 3.5 7.5-8" fill="none" stroke="#2E7D32" stroke-width="2.2" stroke-linecap="square" pathLength="1"/></svg>Checked Jan 8</span></dd>
+      </dl>
+    </article>
+    <article class="slip">
+      <div class="slip-h"><b>Bid B</b><span>Example Fence &amp; Gate</span></div>
+      <dl>
+        <dt>Total</dt><dd>$5,925</dd>
+        <dt>Stain to match</dt><dd class="note">Not included<span class="flag">+$480</span></dd>
+        <dt>Insurance</dt><dd><span class="ok"><svg viewBox="0 0 16 16" aria-hidden="true"><path class="draw" d="M2.5 8.5l3.5 3.5 7.5-8" fill="none" stroke="#2E7D32" stroke-width="2.2" stroke-linecap="square" pathLength="1"/></svg>Checked Jan 8</span></dd>
+      </dl>
+    </article>
+    <article class="slip">
+      <div class="slip-h"><b>Bid C</b><span>Placeholder Fence Co.</span></div>
+      <dl>
+        <dt>Total</dt><dd>$7,350</dd>
+        <dt>Warranty</dt><dd>2 years</dd>
+        <dt>Workers' comp</dt><dd class="note">Renews Feb 15<span class="flag">Follow up</span></dd>
+      </dl>
+    </article>
+  </div>
+  </div>
+</section>
+<section class="under"><div class="wrap">
+  <div class="rollup" aria-label="How the three bids compare on one page">
+    <div class="lbl">One page<small>Same scope, priced like for like</small></div>
+    <div class="v"><b>$6,840</b>Bid A, ready to award</div>
+    <div class="v"><b>$6,405</b>Bid B with stain added</div>
+    <div class="v"><b>$7,350</b>Bid C once comp renews</div>
+  </div>
+  <p class="sample">Sample bids for a fence repair. Contractor names and prices are fictional.</p>
+</div></section>
+
+<div class="perf" style="background-color:var(--ink);border-top-color:rgba(255,255,255,.25)" aria-hidden="true"></div>
+
+<style>
+.packet{background:var(--ink);color:var(--white);padding:clamp(52px,7vw,96px) 0}
+.packet h2{color:var(--white)}
+.packet a{color:var(--white)}.packet a:hover{color:var(--green-soft)}
+.packet .wrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(28px,5vw,72px);align-items:center}
+.packet p{color:#D3D8E2}
+.pages-list{margin:22px 0 28px;padding:0;list-style:none;border-top:1px solid rgba(255,255,255,.22)}
+.pages-list li{padding:12px 0;border-bottom:1px solid rgba(255,255,255,.22)}
+.pages-list b{font:600 21px/1.2 var(--f-display);display:block}
+.pages-list span{color:#C9CFDB;font-size:15.5px}
+.sheaf{position:relative;aspect-ratio:1.18/1;display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
+.sheaf img{transition:transform .25s cubic-bezier(.16,1,.3,1)}.sheaf:hover img:nth-child(3){transform:translateY(-6px)}
+.sheaf img{position:absolute;width:62%;height:auto;background:var(--white);border-radius:2px;box-shadow:0 1px 0 rgba(31,42,68,.12),0 8px 18px -10px rgba(31,42,68,.35)}
+.sheaf img:nth-child(1){left:0;top:10%}
+.sheaf img:nth-child(2){left:19%;top:5%}
+.sheaf img:nth-child(3){left:38%;top:0}
+.pdf{font-weight:600}
+@media(max-width:860px){.packet .wrap{grid-template-columns:1fr}.sheaf{max-width:560px}}
+</style>
+<section id="packet" class="packet"><div class="wrap">
+  <div>
+    <h2>Meet the BoardReady Packet</h2>
+    <p style="margin-top:16px">Three pages, in the same format every time, so your board knows exactly where to look.</p>
+    <ul class="pages-list">
+      <li><b>The scope</b><span>The job, the requirements every bidder met, and how we gathered bids.</span></li>
+      <li><b>The comparison</b><span>Price, inclusions, schedule, warranty and terms side by side. Gaps flagged.</span></li>
+      <li><b>The verification log</b><span>Insurance, NC registration and references for every bidder, each with a check date.</span></li>
+    </ul>
+    <a class="pdf" href="assets/scopewell-sample-packet.pdf" data-viewer>View the sample packet</a>
+  </div>
+  <button type="button" class="sheaf" data-viewer aria-label="View the sample packet">
+    <img src="assets/packet-page-1.jpg" alt="Sample packet page 1: scope of work" width="850" height="1100" loading="lazy">
+    <img src="assets/packet-page-3.jpg" alt="Sample packet page 3: verification log" width="850" height="1100" loading="lazy">
+    <img src="assets/packet-page-2.jpg" alt="Sample packet page 2: side-by-side comparison of three bids" width="850" height="1100" loading="lazy">
+  </button>
+</div></section>
+
+<div class="perf" style="background-color:var(--paper);--white:var(--ink)" aria-hidden="true"></div>
+
+<style>
+.trades{background:var(--paper);padding:clamp(52px,7vw,96px) 0}
+.trades .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px)}
+.trades h3{font-size:26px;font-weight:600;margin:28px 0 6px}
+.trades p{color:var(--ink-2)}
+.tl2{columns:2;column-gap:36px;margin:20px 0 0;padding:0;list-style:none;border-top:2px solid var(--ink)}
+.tl2 li{break-inside:avoid;padding:10px 0;border-bottom:1px solid var(--rule);font-weight:600}
+.tl2 li span{display:block;font-weight:400;color:var(--ink-2);font-size:15px}
+.crew{margin:30px 0 0}
+.crew img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 50%;display:block;border-radius:2px}
+.crew figcaption{font-size:12.5px;color:var(--ink-2);margin-top:8px}
+@media(max-width:860px){.trades .wrap{grid-template-columns:1fr}}
+@media(max-width:520px){.tl2{columns:1}}
+</style>
+<section id="trades" class="trades"><div class="wrap">
+  <div>
+    <h2>Who it&rsquo;s for</h2>
+    <h3>Community association managers</h3>
+    <p>You run a portfolio. When the usual vendor is booked, slow or wrong for the job, get fresh bids without a week of phone tag.</p>
+    <h3>Self-managed HOA boards</h3>
+    <p>You're volunteers. Get a fair, documented comparison before the vote, plus a record that shows the board did its homework.</p>
+    <figure class="crew"><img src="assets/lawn-crew-1200.jpg" srcset="assets/lawn-crew-1200.jpg 1200w, assets/lawn-crew-2000.jpg 2000w" sizes="(max-width:860px) 92vw, 40vw" alt="A landscaping crew mowing and edging a residential lawn in Huntersville, North Carolina" width="2000" height="1333" loading="lazy"><figcaption>Photo: Michael Smith, Unsplash</figcaption></figure>
+  </div>
+  <div>
+    <h2>Trades we cover</h2>
+    <ul class="tl2">
+      <li>Landscaping and grounds<span>Maintenance contracts, renovations, mulch</span></li>
+      <li>Tree work<span>Removals, pruning, storm cleanup</span></li>
+      <li>Fencing and gates<span>Entrances, pool fences, repairs</span></li>
+      <li>Paving and concrete<span>Sealcoating, striping, sidewalks</span></li>
+      <li>Pressure washing<span>Sidewalks, amenities, signage</span></li>
+      <li>Painting<span>Clubhouses, fences, townhome exteriors</span></li>
+      <li>Roofing and gutters<span>Amenity buildings, townhome sections</span></li>
+      <li>Pools<span>Management, repairs, resurfacing</span></li>
+      <li>Ponds and irrigation<span>Aeration, algae control, sprinklers</span></li>
+      <li>Playgrounds and amenities<span>Equipment, surfacing, site furniture</span></li>
+      <li>Pest control<span>Common areas and amenity buildings</span></li>
+      <li>Something else<span>Tell us the project and we'll scope it</span></li>
+    </ul>
+  </div>
+</div></section>
+
+<div class="perf" style="background-color:var(--white);--white:var(--paper)" aria-hidden="true"></div>
+
+<style>
+.timeline{padding:clamp(52px,7vw,96px) 0 clamp(36px,5vw,64px)}
+.timeline h2{max-width:18em}
+.timeline .lede{color:var(--ink-2);margin-top:14px}
+.cal{margin-top:30px;display:grid;grid-template-columns:repeat(10,minmax(0,1fr));border:2px solid var(--ink);border-radius:2px}
+.cal .d{border-right:1px solid var(--rule);padding:8px 8px 10px;font-size:13px;color:var(--ink-2);min-height:44px}
+.cal .d:nth-child(10){border-right:0}
+.cal .d b{display:block;font:500 22px/1.1 var(--f-display);color:var(--ink)}
+.cal .wk{border-right:2px solid var(--ink)}
+.bars{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:8px 0;margin-top:10px}
+.bar{padding:10px 12px;border-radius:2px;font-size:15px;line-height:1.35}
+.bar b{display:block;font-weight:600}
+.b1{grid-column:1/2;background:var(--tint)}
+.b2{grid-column:2/10;background:var(--green-tint)}
+.b3{grid-column:10/11;background:var(--ink);color:var(--white)}
+.before{font-size:15px;color:var(--ink-2);margin:14px 0 0}
+@media(max-width:860px){
+  .cal{display:none}
+  .bars{grid-template-columns:1fr}
+  .b1,.b2,.b3{grid-column:auto}
+}
+@media(min-width:861px){.b1 span,.b3 span{display:none}}
+</style>
+<section id="timeline" class="timeline"><div class="wrap">
+  <h2>From request to board-ready in 10 business days</h2>
+  <p class="lede">Submit the project in about two minutes. Approve the contractor criteria, name anyone to exclude, and the clock starts.</p>
+  <div class="cal" aria-hidden="true">
+    <div class="d"><b>1</b>Mon</div><div class="d"><b>2</b>Tue</div><div class="d"><b>3</b>Wed</div><div class="d"><b>4</b>Thu</div><div class="d wk"><b>5</b>Fri</div>
+    <div class="d"><b>6</b>Mon</div><div class="d"><b>7</b>Tue</div><div class="d"><b>8</b>Wed</div><div class="d"><b>9</b>Thu</div><div class="d"><b>10</b>Fri</div>
+  </div>
+  <div class="bars">
+    <div class="bar b1"><b>Day 1</b><span>Scope sent to bidders</span></div>
+    <div class="bar b2"><b>Days 2 to 9: bids and checks</b>Same scope to every contractor, questions answered in writing, insurance and registration verified and dated.</div>
+    <div class="bar b3"><b>Day 10</b><span>Packet delivered</span></div>
+  </div>
+  <p class="before">Day 1, the scope goes out. By day 10, your packet is in your inbox, ready to forward to the board.</p>
+</div></section>
+
+<style>
+.terms{padding:clamp(20px,3vw,36px) 0 clamp(52px,7vw,96px)}
+.terms h2{margin-bottom:22px}
+.tgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:2px solid var(--ink)}
+.tgrid div{padding:18px 28px 18px 0;border-bottom:1px solid var(--rule)}
+.tgrid div:nth-child(odd){border-right:1px solid var(--rule)}
+.tgrid div:nth-child(even){padding-left:28px}
+.tgrid b{display:block;font:600 23px/1.2 var(--f-display);margin-bottom:4px}
+.tgrid span{color:var(--ink-2)}
+@media(max-width:700px){.tgrid{grid-template-columns:1fr}.tgrid div:nth-child(odd){border-right:0}.tgrid div:nth-child(even){padding-left:0}}
+</style>
+<section id="terms" class="terms"><div class="wrap">
+  <h2>How we operate</h2>
+  <div class="tgrid">
+    <div><b>You approve before we reach out</b><span>No contractor sees your project until you approve the criteria.</span></div>
+    <div><b>You stay the board's contact</b><span>We never contact board members or residents. Everything routes through you.</span></div>
+    <div><b>We compare, the board decides</b><span>The packet lays out the facts and flags open questions. It never picks a winner.</span></div>
+    <div><b>Zero contractor fees</b><span>We&rsquo;re paid only by you. No bidder is in your packet because they paid to be.</span></div>
+  </div>
+</div></section>
+
+<style>
+.contact{background:var(--paper);padding:clamp(48px,6vw,84px) 0}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:32px;align-items:end}
+.contact p{color:var(--ink-2)}
+.mail{display:inline-block;font:italic 500 clamp(26px,3vw,36px)/1.2 var(--f-display);margin-top:4px}
+.contact .side{justify-self:end}
+.contact .side p{font-size:15px;margin:10px 0 0}
+@media(max-width:760px){.contact .wrap{grid-template-columns:1fr}.contact .side{justify-self:start}}
+</style>
+<style>
+.contractors{padding:0 0 clamp(52px,7vw,96px)}
+.contractors .cgrid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px);border-top:2px solid var(--ink);padding-top:clamp(28px,4vw,48px)}
+.contractors p{color:var(--ink-2)}
+.send{margin:0 0 24px;padding:0;list-style:none;columns:2;column-gap:36px}
+.send li{break-inside:avoid;padding:9px 0;border-bottom:1px solid var(--rule);font-weight:600;font-size:16px}
+.btn-line{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border:1.5px solid var(--ink);border-radius:4px;font:600 16px/1 var(--f-body);text-decoration:none;transition:background-color .15s cubic-bezier(.2,.8,.2,1),color .15s cubic-bezier(.2,.8,.2,1)}
+.btn-line:hover{background:var(--ink);color:var(--white)}
+@media(max-width:860px){.contractors .cgrid{grid-template-columns:1fr}}
+@media(max-width:520px){.send{columns:1}}
+</style>
+<section id="contractors" class="contractors"><div class="wrap"><div class="cgrid">
+  <div>
+    <h2>Contractors: join the network</h2>
+  </div>
+  <div>
+    <p>Licensed, insured contractors get invited to bid on HOA projects across Wake, Durham and Orange counties. Joining is free, bidding is free, and we never charge contractors to appear in a packet.</p>
+    <p>To join, email us your:</p>
+    <ul class="send">
+      <li>Company name</li><li>Your trades</li><li>Counties you serve</li><li>Contact name and phone</li><li>Website</li><li>Current certificate of insurance</li>
+    </ul>
+    <a class="btn-line" href="mailto:drewj@scopewellnc.com?subject=Contractor%20list%3A%20%5Byour%20company%5D&amp;body=Company%20name%3A%0ATrade(s)%3A%0ACounties%20you%20serve%3A%0AContact%20name%20and%20phone%3A%0AWebsite%3A%0A(Please%20attach%20a%20current%20certificate%20of%20insurance.)">Email us to join</a>
+  </div>
+</div></div></section>
+
+<div class="perf" style="background-color:var(--paper)" aria-hidden="true"></div>
+<section id="contact" class="contact"><div class="wrap">
+  <div>
+    <h2>Start your first packet</h2>
+    <p style="margin-top:14px">Submit the project through the request form or email us. We respond within one business day. Founding clients get their first packet free for a short feedback call.</p>
+    <a class="mail" href="mailto:drewj@scopewellnc.com">drewj@scopewellnc.com</a>
+  </div>
+  <div class="side">
+    <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSdhF74ZkAnkpQjIoyxmmRJj4St-F3AcYtlVZgbdQwkEioommQ/viewform?usp=header">Start a packet</a>
+    <p>Takes about two minutes.</p>
+  </div>
+</div></section>
+
+<style>
+footer{background:var(--ink);color:#E4E7EE;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:14px 30px;padding-top:30px;padding-bottom:12px}
+footer img{height:22px;display:block;margin-right:auto}
+footer a{color:var(--white)}
+footer a:hover{color:var(--green-soft)}
+footer .fine{display:block;max-width:var(--max);margin:0 auto;padding-top:0;padding-bottom:28px;font-size:13px;color:#C3C9D6}
+</style>
+<footer>
+  <div class="wrap">
+    <img src="assets/wordmark-white.svg" alt="Scopewell" width="98" height="22">
+    <span>Raleigh, North Carolina</span>
+    <a href="mailto:drewj@scopewellnc.com">drewj@scopewellnc.com</a>
+    <a href="legal.html">Terms and privacy</a>
+  </div>
+  <p class="wrap fine">© 2026 Scopewell. Scopewell coordinates bids and checks documents. It is not a contractor and does not perform, supervise or guarantee contractor work.</p>
+</footer>
+
+<style>
+.viewer{width:min(980px,calc(100vw - 24px));height:min(94vh,100%);max-height:none;padding:0;border:0;border-radius:4px;background:var(--paper);color:var(--ink)}
+.viewer::backdrop{background:rgba(31,42,68,.78)}
+body:has(.viewer[open]){overflow:hidden}
+.vbar{display:flex;align-items:center;gap:16px;flex-wrap:wrap;padding:12px 18px;background:var(--white);border-bottom:1px solid var(--rule);position:sticky;top:0}
+.vbar b{font:600 20px/1.2 var(--f-display);margin-right:auto}
+.vbar span{font-size:14px;color:var(--ink-2)}
+.vbar a{font-weight:600;font-size:15px}
+.vclose{min-height:40px;padding:0 14px;border:1.5px solid var(--ink);border-radius:4px;background:var(--white);color:var(--ink);font:600 15px/1 var(--f-body);cursor:pointer}
+.vclose:hover{background:var(--ink);color:var(--white)}
+@media(max-width:600px){.vbar span{display:none}.vbar{gap:10px 14px}}
+.vpages{height:calc(100% - 65px);overflow:auto;padding:clamp(12px,3vw,28px);display:grid;gap:clamp(12px,2vw,24px);justify-items:center}
+.vpages img{width:100%;max-width:850px;height:auto;background:var(--white);box-shadow:0 1px 0 rgba(31,42,68,.12),0 10px 24px -14px rgba(31,42,68,.5)}
+</style>
+<dialog class="viewer" id="viewer" aria-labelledby="viewer-title">
+  <div class="vbar">
+    <b id="viewer-title">Sample BoardReady Packet</b>
+    <span>3 pages, fictional data</span>
+    <a href="assets/scopewell-sample-packet.pdf" download>Download PDF</a>
+    <button type="button" class="vclose">Close</button>
+  </div>
+  <div class="vpages">
+    <img src="assets/packet-page-1.jpg" alt="Page 1: scope of work for a sample fence repair" width="1445" height="1870" loading="lazy">
+    <img src="assets/packet-page-2.jpg" alt="Page 2: side-by-side comparison of three sample bids" width="1445" height="1870" loading="lazy">
+    <img src="assets/packet-page-3.jpg" alt="Page 3: verification log with dated insurance and registration checks" width="1445" height="1870" loading="lazy">
+  </div>
+</dialog>
+<script>
+{
+  const d = document.getElementById('viewer');
+  for (const el of document.querySelectorAll('[data-viewer]')) el.addEventListener('click', e => { if (d.showModal) { e.preventDefault(); d.showModal(); d.querySelector('.vpages').scrollTop = 0; } });
+  d.querySelector('.vclose').addEventListener('click', () => d.close());
+  d.addEventListener('click', e => { if (e.target === d) d.close(); });
+}
+</script>
+</body>
+</html>
