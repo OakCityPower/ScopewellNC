@@ -349,12 +349,22 @@ a:hover{color:var(--green)}
 .contractors{padding:0 0 clamp(52px,7vw,96px)}
 .contractors .cgrid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px);border-top:2px solid var(--ink);padding-top:clamp(28px,4vw,48px)}
 .contractors p{color:var(--ink-2)}
-.send{margin:0 0 24px;padding:0;list-style:none;columns:2;column-gap:36px}
-.send li{break-inside:avoid;padding:9px 0;border-bottom:1px solid var(--rule);font-weight:600;font-size:16px}
 .btn-line{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border:1.5px solid var(--ink);border-radius:4px;font:600 16px/1 var(--f-body);text-decoration:none;transition:background-color .15s cubic-bezier(.2,.8,.2,1),color .15s cubic-bezier(.2,.8,.2,1)}
 .btn-line:hover{background:var(--ink);color:var(--white)}
 @media(max-width:860px){.contractors .cgrid{grid-template-columns:1fr}}
-@media(max-width:520px){.send{columns:1}}
+.cform{margin-top:6px}
+.cfields{display:grid;grid-template-columns:1fr 1fr;gap:14px 18px;margin-bottom:18px}
+.cfields label{display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:15px}
+.cfields input{font:400 16px/1.2 var(--f-body);color:var(--ink);min-height:48px;padding:0 14px;border:1.5px solid var(--rule);border-radius:4px;background:var(--white)}
+.cfields input:focus{outline:none;border-color:var(--green);box-shadow:0 0 0 3px var(--green-tint)}
+.hp{position:absolute;left:-9999px}
+.cnote{font-size:14px;margin:12px 0 0}
+.cstatus{font-weight:600;margin:8px 0 0}
+.cstatus:empty{display:none}
+.cform.done .cfields,.cform.done .btn,.cform.done .cnote{display:none}
+.cform .btn{border:0;cursor:pointer}
+.cform .btn:disabled{opacity:.6;cursor:default}
+@media(max-width:520px){.cfields{grid-template-columns:1fr}}
 </style>
 <section id="contractors" class="contractors"><div class="wrap"><div class="cgrid">
   <div>
@@ -362,11 +372,21 @@ a:hover{color:var(--green)}
   </div>
   <div>
     <p>Licensed, insured contractors get invited to bid on HOA projects across Wake, Durham and Orange counties. Joining is free, bidding is free, and we never charge contractors to appear in a packet.</p>
-    <p>To join, email us your:</p>
-    <ul class="send">
-      <li>Company name</li><li>Your trades</li><li>Counties you serve</li><li>Contact name and phone</li><li>Website</li><li>Current certificate of insurance</li>
-    </ul>
-    <a class="btn-line" href="mailto:drewj@scopewellnc.com?subject=Contractor%20list%3A%20%5Byour%20company%5D&amp;body=Company%20name%3A%0ATrade(s)%3A%0ACounties%20you%20serve%3A%0AContact%20name%20and%20phone%3A%0AWebsite%3A%0A(Please%20attach%20a%20current%20certificate%20of%20insurance.)">Email us to join</a>
+    <form class="cform" id="cform" action="https://api.web3forms.com/submit" method="POST">
+      <input type="hidden" name="access_key" value="50d43d95-702f-4d97-8a7e-2cafe6f090fd">
+      <input type="hidden" name="subject" value="New contractor sign-up from scopewellnc.com">
+      <input type="hidden" name="from_name" value="Scopewell website">
+      <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div class="cfields">
+        <label>Name<input type="text" name="name" autocomplete="name" required></label>
+        <label>Company<input type="text" name="company" autocomplete="organization" required></label>
+        <label>Phone<input type="tel" name="phone" autocomplete="tel" required></label>
+        <label>Email<input type="email" name="email" autocomplete="email" required></label>
+      </div>
+      <button class="btn" type="submit">Join the network</button>
+      <p class="cnote">We&rsquo;ll reach out to confirm your trades, service area and certificate of insurance.</p>
+      <p class="cstatus" role="status" aria-live="polite"></p>
+    </form>
   </div>
 </div></div></section>
 
@@ -434,6 +454,23 @@ body:has(.viewer[open]){overflow:hidden}
   for (const el of document.querySelectorAll('[data-viewer]')) el.addEventListener('click', e => { if (d.showModal) { e.preventDefault(); d.showModal(); d.querySelector('.vpages').scrollTop = 0; } });
   d.querySelector('.vclose').addEventListener('click', () => d.close());
   d.addEventListener('click', e => { if (e.target === d) d.close(); });
+}
+</script>
+<script>
+{
+  const f = document.getElementById('cform'), st = f.querySelector('.cstatus'), b = f.querySelector('button');
+  f.addEventListener('submit', async e => {
+    e.preventDefault();
+    b.disabled = true; st.textContent = 'Sending...';
+    try {
+      const r = await fetch(f.action, { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(f) });
+      const d = await r.json();
+      if (!d.success) throw new Error(d.message);
+      f.classList.add('done'); st.textContent = "Thanks. You're on the list, and we'll be in touch within a few business days.";
+    } catch (err) {
+      b.disabled = false; st.textContent = 'Your sign-up didn't go through. Check your connection and try again, or email drewj@scopewellnc.com.';
+    }
+  });
 }
 </script>
 </body>
